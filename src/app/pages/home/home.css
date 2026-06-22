@@ -1,0 +1,104 @@
+.hero{
+  height:90vh;
+
+  background-image:
+  linear-gradient(
+      rgba(0,0,0,0.65),
+      rgba(0,0,0,0.65)
+  ),
+  url('https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=1800&q=90');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  position:relative;
+}
+
+
+/* Text Content */
+
+.hero-content{
+
+  position:relative;
+  z-index:2;
+
+  text-align:center;
+
+  color:white;
+
+  padding:40px;
+
+  background:rgba(0,0,0,0.35);
+
+  border-radius:20px;
+
+  backdrop-filter:blur(5px);
+
+}
+
+
+
+/* Heading */
+
+.hero-content h1{
+
+  font-size:55px;
+
+  color:#ffcc00;
+
+  margin-bottom:20px;
+
+  text-shadow:0 5px 15px black;
+
+}
+
+
+
+/* Paragraph */
+
+.hero-content p{
+
+  font-size:22px;
+
+  margin-bottom:30px;
+
+  color:white;
+
+}
+
+
+
+/* Button */
+
+.hero-content button{
+
+  padding:15px 40px;
+
+  background:#e50914;
+
+  color:white;
+
+  border:none;
+
+  border-radius:30px;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+
+.hero-content button:hover{
+
+  background:#ff1f1f;
+
+  transform:scale(1.08);
+
+}

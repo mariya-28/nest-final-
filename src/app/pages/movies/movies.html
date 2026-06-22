@@ -1,0 +1,22 @@
+<h1 class="title">Popular Movies</h1>
+
+<div *ngIf="movies.length === 0">
+  <h2>Loading Movies...</h2>
+</div>
+
+<div class="movie-container" *ngIf="movies.length > 0">
+
+  <div class="movie-card" *ngFor="let movie of movies">
+
+    <img [src]="movie.image?.medium" alt="Movie Poster">
+
+    <h3>{{ movie.name }}</h3>
+
+    <p>⭐ {{ movie.rating?.average }}</p>
+
+<button (click)="viewDetails(movie)">
+  View Details
+</button>
+  </div>
+
+</div>

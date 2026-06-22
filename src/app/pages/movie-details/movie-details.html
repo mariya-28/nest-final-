@@ -1,0 +1,61 @@
+<div class="container mt-5" *ngIf="movie">
+
+
+<div class="card shadow">
+
+
+<div class="row">
+
+
+<div class="col-md-4">
+
+
+<img
+[src]="movie.image?.medium"
+class="img-fluid">
+
+
+</div>
+
+
+<div class="col-md-8">
+
+
+<h1>
+{{movie.name}}
+</h1>
+
+
+<p [innerHTML]="movie.summary"></p>
+
+
+<h5>
+Language:
+{{movie.language}}
+</h5>
+
+
+<h5>
+Rating:
+⭐ {{movie.rating?.average}}
+</h5>
+
+
+<a routerLink="/movies"
+class="btn btn-dark">
+
+Back
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>

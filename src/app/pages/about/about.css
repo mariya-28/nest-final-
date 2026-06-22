@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ── ABOUT HERO ── */
+.about-container {
+  height: 90vh;
+
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.72),
+      rgba(0, 0, 0, 0.72)
+    ),
+    url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=1400&fit=crop');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ── CARD ── */
+.about-content {
+  width: 70%;
+  text-align: center;
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 50px 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(5px);
+}
+
+/* ── BADGE ── */
+.about-badge {
+  display: inline-block;
+  background: #e50914;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 5px 16px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+/* ── HEADING ── */
+.about-content h1 {
+  font-size: 50px;
+  font-weight: 900;
+  margin-bottom: 18px;
+  color: #e50914;
+  line-height: 1.15;
+}
+
+.about-content h1 span {
+  color: #ffcc00;
+}
+
+/* ── PARAGRAPH ── */
+.about-content p {
+  font-size: 18px;
+  line-height: 1.75;
+  margin-bottom: 20px;
+  color: #ddd;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ── STATS ROW ── */
+.about-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 28px 0;
+  flex-wrap: wrap;
+}
+
+.about-stat-num {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #ffcc00;
+}
+
+.about-stat-label {
+  font-size: 0.78rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+/* ── DIVIDER ── */
+.about-divider {
+  width: 60px;
+  height: 3px;
+  background: #e50914;
+  margin: 24px auto;
+  border-radius: 2px;
+}
+
+/* ── BUTTON ── */
+.about-content button {
+  padding: 13px 34px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  margin: 6px;
+}
+
+.about-content button:hover {
+  background: #b20710;
+  transform: scale(1.04);
+}
+
+.about-content .btn-outline {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.about-content .btn-outline:hover {
+  background: #fff;
+  color: #0d0d0d;
+}
+
+/* ── MOBILE ── */
+@media (max-width: 600px) {
+  .about-content {
+    width: 92%;
+    padding: 30px 20px;
+  }
+
+  .about-content h1 {
+    font-size: 32px;
+  }
+
+  .about-content p {
+    font-size: 16px;
+  }
+
+  .about-stats {
+    gap: 24px;
+  }
+}
